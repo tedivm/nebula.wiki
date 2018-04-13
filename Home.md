@@ -2,7 +2,7 @@ Welcome to the Nebula wiki!
 
 ## Setup
 
-* [[Install with Docker.|InstallDocker]]
+* [[Install with Docker.|InstallWithDocker]]
 * [[Install Natively.|InstallNative]]
 
 ## Profiles
