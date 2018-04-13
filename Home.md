@@ -4,6 +4,7 @@ Welcome to the Nebula wiki!
 
 * [[Install with Docker.|InstallWithDocker]]
 * [[Install Natively.|InstallNative]]
+* [[Install Development Environment.|InstallDevelopmentEnvironment]]
 
 ## Profiles
 
