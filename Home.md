@@ -2,6 +2,7 @@ Welcome to the Nebula wiki!
 
 ## Setup
 
+* [[The Configuration File.|Configuration]]
 * [[Install with Docker.|InstallWithDocker]]
 * [[Install Natively.|InstallNative]]
 * [[Install Development Environment.|InstallDevelopmentEnvironment]]
