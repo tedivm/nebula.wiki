@@ -14,8 +14,7 @@ Welcome to the Nebula wiki!
 
 ## Provisioning
 
-* [[Server Provisioning Status|Server Provisioning Status]]
-* [[Puppet Integration|Puppet Integration]]
+* [[Provisioning Tips|]]
 
 ## Profiles
 
