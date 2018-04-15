@@ -4,6 +4,7 @@ Welcome to the Nebula wiki!
 
 * [[The Configuration File.|Configuration]]
 * [[AWS Permissions.|AWS Permissions]]
+* [[Controlling Instance Families.|Controlling Instance Families]]
 
 ## Installation
 
