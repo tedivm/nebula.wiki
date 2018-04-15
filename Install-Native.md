@@ -85,7 +85,7 @@ python db/manage.py upgrade
 
 ### App
 
-Create this file at `/etc/dinit/nebula_app.conf`.
+Create this file at `/etc/init/nebula_app.conf`.
 ```
 description "Nebula Gunicorn application"
 
@@ -105,7 +105,7 @@ exec /opt/nebula/env/bin/gunicorn --workers 3 --bind unix:/tmp/nebula.sock -m 00
 
 ### Worker
 
-Create this file at `/etc/dinit/nebula_worker.conf`.
+Create this file at `/etc/init/nebula_worker.conf`.
 ```
 description "Nebula Celery Worker"
 
