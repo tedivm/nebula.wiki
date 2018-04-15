@@ -12,6 +12,11 @@ Welcome to the Nebula wiki!
 * [[Install Natively.|Install Native]]
 * [[Install Development Environment.|Install Development Environment]]
 
+## Provisioning
+
+* [[Server Provisioning Status|Server Provisioning Status]]
+* [[Puppet Integration|Puppet Integration]]
+
 ## Profiles
 
 * [[Creating New Profiles.|Launch Profiles]]
