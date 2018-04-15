@@ -35,6 +35,9 @@ The environmental variable `SETTINGS` should contain the absolute path to the co
 * `security_group`: The security group to launch the instance into.
 * `auto_live`: When set to True systems will automatically become available on launch. When disabled it will be the responsibility of the instance's provisioning script to set the `Status` tag to `Live` in order to make the machine available.
 * `iam_instance_profile` (optional): When set this IAM Instance Profile will be attached to the new instances.
+* `instances` (optional): 
+  * `blacklist`: An array containing instance families which Nebula should not use.
+  * `whitelist`: If defined only instance families in this array will be used by Nebula.
 
 ### LDAP
 
