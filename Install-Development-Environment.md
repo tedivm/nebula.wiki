@@ -27,3 +27,13 @@ To actually destroy the existing containers run `docker-compose down`. Since thi
 * Individual containers can be restarted by running `docker-compose restart servicename` (ie, `docker-compose restart app`).
 * `docker-compose exec -u root servicename /bin/bash` will launch a shell as root for that service.
 
+## Accessing the Application
+
+The web application portion of Nebula should be available through `127.0.0.1`.
+
+### Users
+
+There are two users in the LDAP directory-
+
+* `admin` (password: `admin`)
+* `user` (password: `user`)
