@@ -3,7 +3,7 @@
 
 ### [Nebula App](https://hub.docker.com/r/tedivm/nebula_app/)
 
-This image contains the Nebula Website App. It exposes the web application over port 80. It is recommended that another SSL terminated container (such as [fsouza/docker-ssl-proxy/](https://hub.docker.com/r/fsouza/docker-ssl-proxy/) or [jwilder/nginx-proxy](https://hub.docker.com/r/jwilder/nginx-proxy/)) sit in front of this specific service to expose it.
+This image contains the Nebula Website App. It exposes the web application over port 80. It is recommended that another SSL terminated container (such as [fsouza/docker-ssl-proxy](https://hub.docker.com/r/fsouza/docker-ssl-proxy/) or [jwilder/nginx-proxy](https://hub.docker.com/r/jwilder/nginx-proxy/)) sit in front of this specific service to expose it.
 
 ### [Nebula Worker](https://hub.docker.com/r/tedivm/nebula_worker/)
 
