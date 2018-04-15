@@ -10,7 +10,7 @@ Welcome to the Nebula wiki!
 
 ## Profiles
 
-* [[Creating New Profiles.|Create Profile]]
+* [[Creating New Profiles.|Launch Profiles]]
 * [[Updating Profiles Automatically with the Profile API.|Profile API]]
 
 ## SSH Keys
