@@ -1,9 +1,12 @@
 Welcome to the Nebula wiki!
 
-## Setup
+## Configuration
 
 * [[The Configuration File.|Configuration]]
 * [[AWS Permissions.|AWS Permissions]]
+
+## Installation
+
 * [[Install with Docker.|Install With Docker]]
 * [[Install Natively.|Install Native]]
 * [[Install Development Environment.|Install Development Environment]]
