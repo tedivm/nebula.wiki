@@ -1,5 +1,7 @@
 Launch Profiles are the configuration settings used to launch new AWS Instances. Each profile has three fields-
 
+![Server Profiles](https://raw.githubusercontent.com/tedivm/nebula/master/docs/images/profile_editor.png)
+
 * `name`: This is purely informational and is meant to let users know what they are launching. Names are typically in the format `Category (details)`, such as `DeepLearning (cuda8)`.
 
 * `AMI`: This is the specific AMI that will be used when the profile is launched.
