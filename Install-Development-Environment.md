@@ -2,9 +2,15 @@ Nebula uses [docker-compose](https://docs.docker.com/compose/) to build a develo
 
 ## Configuring
 
+## Docker and Docker Compose
+
+To run the development environment you will need both [docker](https://docs.docker.com/install/) and [docker-compose](https://docs.docker.com/compose/install/).
+
 ### Settings File
 
-Before building the environment you will need to alter the settings file `docker/app/settings.yaml` and add your `AWS` region, subnets, and security group.
+Before building the environment you will need to alter the settings file `docker/app/settings.yaml` and add your `AWS` region, subnets, and security group. 
+
+If you don't know what those values are or have not yet set up an account with AWS then [this tutorial](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/get-set-up-for-amazon-ec2.html) might be a good place to start.
 
 ### AWS Credentials
 
@@ -14,7 +20,7 @@ You will need to add your AWS Credentials to your machine before building the en
 
 ### Launching
 
-Now you just need to run `docker-compose up --build` inside the project directory. From there the containers will build, the servers will launch, and the initial development data will get imported in. You will see the output logs from each container in the terminal you ran the command in.
+Now you need to run `docker-compose up --build` inside the project directory. From there the containers will build, the servers will launch, and the initial development data will get imported in. You will see the output logs from each container in the terminal you ran the command in.
 
 ### Stopping and Destroying
 
