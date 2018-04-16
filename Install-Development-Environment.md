@@ -29,7 +29,20 @@ To actually destroy the existing containers run `docker-compose down`. Since thi
 
 ## Accessing the Application
 
+### Emulating Production
+
 The web application portion of Nebula should be available through `127.0.0.1`.
+
+### Development Server
+
+Running Flask in debug mode makes development easier, as it provides much more detailed logs and will reload the application when files change.
+
+```
+docker-compose exec -u nebula app /bin/bash
+./bin/devserv.sh
+```
+
+When run this `debug` server is available at `127.0.0.1:5000`.
 
 ### Users
 
