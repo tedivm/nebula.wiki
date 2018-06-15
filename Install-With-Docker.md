@@ -13,7 +13,7 @@ In addition to the general worker, this container also runs the `beat` service. 
 
 ## Configuration
 
-When running containers based off of these images you have two options for storing the [[configuration details|Configure]]- saving the configuration details in `/app/settings.yaml` or storing them in the AWS Secrets Manager. 
+When running containers based off of these images you have two options for storing the [[configuration details|Configuration]]- saving the configuration details in `/app/settings.yaml` or storing them in the AWS Secrets Manager. 
 
 Storing the settings in a file can be accomplished by building a new image with the configuration present or by mounting a volume. 
 
