@@ -13,9 +13,11 @@ In addition to the general worker, this container also runs the `beat` service. 
 
 ## Configuration
 
-Running containers based off of either image will require the [[configuration file|Configure]] to be present at `/app/settings.yaml`. This can be accomplished by building a new image with the configuration present or by mounting a volume. 
+When running containers based off of these images you have two options for storing the [[configuration details|Configure]]- saving the configuration details in `/app/settings.yaml` or storing them in the AWS Secrets Manager. 
 
-The specific location Nubula will look for the configuration file can be changed by changing the `SETTINGS` environmental variable.
+Storing the settings in a file can be accomplished by building a new image with the configuration present or by mounting a volume. 
+
+Storing the settings in the AWS Secrets Manager simply requires you to define the environmental variable `AWS_SECRETS_SETTINGS` with the name of the secret.
 
 ## AWS Credentials
 
