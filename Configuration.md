@@ -1,6 +1,23 @@
 Both the Nebula Worker and the Nebula App services use the same configuration file. This file is formatted in YAML and has multiple sections that will need configuring.
 
-The environmental variable `SETTINGS` should contain the absolute path to the configuration file.
+## Deploying Settings
+
+Nebula has two ways to read settings- the filesystem and the [AWS Secrets Manager](https://aws.amazon.com/secrets-manager/).
+
+### File Based Settings
+
+The Nebula configuration can be stored as a file that exists alongside the application itself. To tell Nebula where this file is simply define the `SETTINGS` environmental variable with the absolute path to the configuration file.
+
+### AWS Secrets Manager Based Settings
+
+Nebula can also pull the configuration directly from the AWS Secrets Manager. This method is slightly more complicated but makes it far easier to deploy and upgrade Nebula using a container based approach.
+
+1. First create the settings file as you normally would.
+2. To upload the settings run `./bin/config_to_sm.sh /path/to/file NameOfSecret`. The `NameOfSecret` value can be any string.
+3. Make sure that the "IAM Role" being used by Nebula has access to the secret.
+4. Set the environmental variable `AWS_SECRETS_SETTINGS` to the `NameOfSecret` from the previous step before launching Nebula.
+
+That's it! The `config_to_sm.sh` script will create the secret if it doesn't exist or update it if it does. When Nebula starts up it will download the configuration file from the Secrets Manager.
 
 ## Sections 
 
