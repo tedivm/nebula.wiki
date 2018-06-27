@@ -88,7 +88,7 @@ It is not required to setup email but it it used by a few features.
 
 ## Generating a Secret Key
 
-In a python shell (`python -i):
+In a python shell (`python -i`):
 
 ```
 import binascii
