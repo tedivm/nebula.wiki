@@ -23,6 +23,21 @@ The API can also be accessed using the credentials of a Nebula Admin. This metho
 
 When using this method the HTTP Headers `username` and `password` should be set with user's credentials.
 
+## NebulaCLI
+
+The [NebulaCLI](https://github.com/tedivm/nebula-cli) provides a simple program that can be used in shell scripts to handle most needed tasks without having to get into the specifics of the API itself.
+
+With it you can set the system status to Live-
+
+```
+nebulacli set_status Live
+```
+
+You can also have it tell Nebula the system's name-
+
+```
+nebulacli set_name $(cat /etc/hostname)
+```
 
 ## API Endpoints
 
