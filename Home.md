@@ -14,6 +14,7 @@ Welcome to the Nebula wiki!
 
 ## Provisioning
 
+* [[Provisioning API|]]
 * [[Provisioning Tips|]]
 
 ## Profiles
