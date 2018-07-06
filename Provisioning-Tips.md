@@ -6,6 +6,8 @@ The `Status` tag is a special tag for Nebula- it use used to specify to Nebula t
 
 Using the `auto_live` [[configuration|Configuration]] option automatically sets this value to `Live`. Otherwise it is the responsibility of the provisioning system or scripts to set this tag directly.
 
+One simple way to set the Status tag from a machine without having to give it access to edit its own tags is to use the [NebulaCLI](https://github.com/tedivm/nebula-cli) project. 
+
 ## Tags
 
 Nebula tags the AWS Instances it launches with a variety of tags that can be used by provisioning systems.
@@ -17,6 +19,7 @@ Nebula tags the AWS Instances it launches with a variety of tags that can be use
 * `Label` - the label given to the server by the user.
 * `Shutdown` - if the server has a scheduled shutdown it will be this unix timestamp.
 * `Status` - the provisioning status of the server, as defined by the Ops team. The server will be available to users at `Live`.
+
 
 ## Puppet
 
