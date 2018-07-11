@@ -1,4 +1,4 @@
-The [Configuration File|Configuration] has the option to blacklist or whitelist instance families.
+The [[Configuration File|Configuration]] has the option to blacklist or whitelist instance families.
 
 ## Whitelisting
 
