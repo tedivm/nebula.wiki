@@ -20,7 +20,7 @@ If you don't know what those values are or have not yet set up an account with A
 
 ### AWS Credentials
 
-You will need to add your AWS Credentials to your machine before building the environment. The easiest way to do that is with the [aws cli configure](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-started.html) command, which will add give you an interactive prompt to enter the your credentials and create the needed files.
+You will need to add your AWS Credentials to your machine before building the environment. The easiest way to do that is with the [aws cli configure](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-started.html) command, which will add give you an interactive prompt to enter the your credentials and create the needed files. The `docker-compose.yaml` configuration is already setup to share the AWS configuration files from the host machine.
 
 ## Controlling the Environment
 
