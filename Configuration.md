@@ -47,6 +47,7 @@ That's it! The `config_to_sm.sh` script will create the secret if it doesn't exi
 ### AWS
 
 * `region`: The region to launch instances into.
+* `use_launch_templates`: When true profiles will be disabled and launch templates will be used instead. This renders many of the other options below useless, as the values will be set in the launch templates instead.
 * `ebs_optimized`: Should instances be EBS optimized.
 * `subnets`: An array of subnets to launch machines into. They will be attempted in order, with failures (such as `INSUFFICIENT_CAPACITY` errors for specific availability zones) skipped over in favor of the next subnet.
 * `security_group`: The security group to launch the instance into.
